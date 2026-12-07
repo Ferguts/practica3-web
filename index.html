@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soluciones Digitales</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO Y MENÚ RESPONSIVE -->
+    <header class="cabecera">
+        <a href="#inicio" class="logo">Soluciones<span>Digitales</span></a>
+
+        <!-- Truco con checkbox: al marcarlo, el CSS muestra el menú en móviles -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-icono" aria-label="Abrir menú">&#9776;</label>
+
+        <nav class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#galeria">Galería</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- INICIO / BANNER -->
+        <section id="inicio" class="banner">
+            <img src="images/banner.svg" alt="Banner principal">
+            <div class="banner-texto">
+                <h1>Soluciones digitales para tu negocio</h1>
+                <p>Diseñamos páginas web modernas, rápidas y adaptadas a cualquier pantalla.</p>
+                <a href="#contacto" class="boton">Contáctanos</a>
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="seccion">
+            <h2>Servicios</h2>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <h3>Diseño web</h3>
+                    <p>Sitios atractivos y responsive que se ven bien en computadora y celular.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Tiendas virtuales</h3>
+                    <p>Catálogos de productos y carritos de compra para vender en línea.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Mantenimiento</h3>
+                    <p>Actualizaciones, correcciones y mejoras para tu sitio existente.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- GALERÍA -->
+        <section id="galeria" class="seccion gris">
+            <h2>Galería</h2>
+            <div class="galeria">
+                <img src="images/galeria1.svg" alt="Proyecto 1">
+                <img src="images/galeria2.svg" alt="Proyecto 2">
+                <img src="images/galeria3.svg" alt="Proyecto 3">
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="seccion">
+            <h2>Contacto</h2>
+
+            <form id="formulario" class="formulario">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="direccion">Dirección</label>
+                <input type="text" id="direccion" name="direccion" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+                <button type="submit" class="boton">Enviar</button>
+            </form>
+
+            <!-- Aquí se muestran los datos enviados -->
+            <div id="resultado" class="resultado" hidden>
+                <h3>Datos recibidos</h3>
+                <p><strong>Nombre:</strong> <span id="r-nombre"></span></p>
+                <p><strong>Correo:</strong> <span id="r-correo"></span></p>
+                <p><strong>Dirección:</strong> <span id="r-direccion"></span></p>
+                <p><strong>Mensaje:</strong> <span id="r-mensaje"></span></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>&copy; 2026 Soluciones Digitales. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
